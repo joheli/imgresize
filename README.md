@@ -5,7 +5,7 @@ Scale images.
 **Usage**:
 
 ```console
-$ imgresize [OPTIONS] COMMAND [ARGS]...
+$ imgresize [OPTIONS] 
 ```
 
 **Options**:
